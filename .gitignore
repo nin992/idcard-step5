@@ -1,0 +1,19 @@
+# environment and editor
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+
+# data and results: not without the mentor's approval
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.webp
+results/
+ocr_text/
+idcard/kie_templates.json
