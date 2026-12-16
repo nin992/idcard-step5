@@ -1,7 +1,7 @@
 """Spanish issue-date rescue (the date under the printed initials)."""
 import numpy as np
 
-from idcard import crop_box, latest_long_year, rescue_date, rescue_short_date, suspicious_lines, valid_short_dates
+from id_pipeline.viz import crop_box, latest_long_year, rescue_date, rescue_short_date, suspicious_lines, valid_short_dates
 from conftest import box
 
 

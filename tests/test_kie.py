@@ -1,8 +1,8 @@
 """KIE: picking each field's line; dates to ISO; check digits."""
 import datetime as dt
 
-from idcard import check_number, cut_value, extract_fields, finish_fields, parse_date, slovakia_expected, value_shape
-from idcard.kie import _plausible
+from id_pipeline.viz import check_number, cut_value, extract_fields, finish_fields, parse_date, slovakia_expected, value_shape
+from id_pipeline.viz.kie import _plausible
 from conftest import centred
 
 TEMPLATES = {"ESP": {

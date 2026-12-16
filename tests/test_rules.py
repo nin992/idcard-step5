@@ -1,5 +1,5 @@
 """Correction rules, plain Latin and reading order."""
-from idcard import fix_mixed_script, fix_spanish_numbers, postprocess_lines, reading_order, to_latin
+from id_pipeline.viz import fix_mixed_script, fix_spanish_numbers, postprocess_lines, reading_order, to_latin
 from conftest import box
 
 

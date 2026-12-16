@@ -70,12 +70,11 @@ def latest_long_year(lines: list[str]) -> int | None:
     return max(years) if years else None
 
 
-def load_gray(path: Path):
+def to_gray(image):
+    """Grayscale copy of a BGR image (an already-gray image is returned as it is)."""
     import cv2
-    import numpy as np
 
-    img = cv2.imdecode(np.fromfile(str(path), dtype=np.uint8), cv2.IMREAD_COLOR)
-    return None if img is None else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    return image if image.ndim == 2 else cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
 
 
 DATE_LIKE = re.compile(r"^\d{2}[ .\-/]?\d{2}[ .\-/]?\d{2,4}$")

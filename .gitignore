@@ -16,4 +16,4 @@ __pycache__/
 *.webp
 results/
 ocr_text/
-idcard/kie_templates.json
+model_params/kie_templates.json

@@ -1,7 +1,7 @@
 """Country detection (AUTO mode)."""
 import pytest
 
-from idcard import BadInput, check_country, detect_country
+from id_pipeline.viz import BadInput, check_country, detect_country
 
 
 def test_country_from_names_mrz_and_labels():

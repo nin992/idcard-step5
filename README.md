@@ -3,37 +3,56 @@
 Turns a picture of an ID card into its printed text and named fields, without LLMs.
 Scope: IDNet ID-card layouts of 9 countries (ALB, ESP, EST, FIN, GRC, LVA, RUS, SRB, SVK). Runs locally.
 
-```python
-from idcard import IDCardReader
+Built as a pipeline of steps (the same structure as the crop project), so it can later run
+after the crop and orientation steps.
 
-reader = IDCardReader()                  # loads kie_templates.json; OCR models load on the first card
-answer = reader.read("card.png")         # country recognised automatically, or reader.read("card.png", "SRB")
-answer["fields"]                         # {"surname": {"value": "MARTÍN", "confidence": 0.99}, ...}
+```python
+from id_pipeline import Pipeline, ReadText, CorrectText, ExtractFields, load_image
+
+pipeline = Pipeline([ReadText("AUTO"), CorrectText(), ExtractFields()])
+ctx = pipeline.run(load_image("card.png"), "card.png")
+ctx.fields        # {"surname": {"value": "MARTÍN", "confidence": 0.99, ...}, ...}
+print(ctx.summary())
 ```
 
-## Files
+Command line: `python app.py card.png` (`--country SRB`, `--latin`, `--json`, `--draw out.png`).
 
-| File | What it does |
-| --- | --- |
-| `idcard/reader.py` | **`IDCardReader`**: runs every step in order (`read`) |
-| `idcard/config.py` | countries and their PaddleOCR language models |
-| `idcard/country.py` | country detection (AUTO mode): MRZ, country names, field labels |
-| `idcard/rules.py` | correction rules: look-alike letters, Spanish numbers |
-| `idcard/rescue.py` | Spanish issue-date rescue: darkness filter + Tesseract |
-| `idcard/latin.py` | plain Latin (ICAO transliteration) |
-| `idcard/kie.py` | KIE: OCR lines → named fields, using the templates |
-| `idcard/normalize.py` | dates to ISO 8601, check digits |
-| `idcard/display.py` | readable field names, confidence, the card with its fields labelled |
-| `idcard/kie_templates.json` | the KIE templates (copy yours here once) |
-| `tests/` | `python -m pytest step5 -q` |
-| `try_card.ipynb` | read one image and show its fields |
+## Layout
 
-## Steps inside `IDCardReader.read`
+```
+app.py                     command line; make_pipeline() builds the steps in order
+model_params/              kie_templates.json (copy it in; not on GitHub)
+id_pipeline/
+    pipeline.py            Pipeline, Step, StepError
+    context.py             Context: everything known about one image; each step adds its fields
+    io.py                  load_image, save_image
+    steps/
+        read_text.py       ReadText: PaddleOCR, reading order, AUTO country
+        correct_text.py    CorrectText: correction rules, Spanish issue-date rescue, plain Latin
+        extract_fields.py  ExtractFields: KIE, ISO dates, check digits, layout check
+    viz/                   the algorithms the steps use
+        ocr.py             OcrEngine: PaddleOCR models, reading order, country / alphabet choice
+        config.py          countries and their PaddleOCR models
+        country.py         country detection: MRZ, country names, field labels
+        rules.py           look-alike letters, Spanish numbers
+        rescue.py          darkness filter + Tesseract for the Spanish issue date
+        latin.py           plain Latin (ICAO)
+        kie.py             lines -> named fields, using the templates
+        normalize.py       dates to ISO 8601, check digits
+        display.py         readable field names, confidence, the card with its fields boxed
+tests/                     python -m pytest -q
+try_card.ipynb             read one image and show its fields
+```
 
-1. PaddleOCR finds and reads every text line (text, box, confidence).
-2. The lines are sorted top-to-bottom, left-to-right.
-3. AUTO mode: the country is found (MRZ 2 points, name or field label 1 point); Russian and Greek cards are read again with their own model.
-4. Correction rules fix look-alike letters and Spanish numbers.
-5. Spanish cards: a hidden issue date is recovered with the darkness filter.
-6. Optional: plain Latin.
-7. KIE: each field takes the closest line with the right format and length; dates become ISO, check digits are checked.
+## The steps
+
+1. **ReadText**: PaddleOCR finds and reads every text line; lines are sorted top-to-bottom, left-to-right.
+   AUTO: the country is found (MRZ 2 points, name or field label 1 point); Russian and Greek
+   cards are read again with their own model. Adds `country`, `ocr_lines`.
+2. **CorrectText**: look-alike letters and Spanish numbers are fixed; a Spanish issue date hidden
+   under the initials is recovered; optionally plain Latin. Adds `lines`, `text`.
+3. **ExtractFields**: each field takes the closest line with the right format and length; dates
+   become ISO, check digits are checked. Adds `fields`, `fields_note`.
+
+A step that can't go on (no text found) raises `StepError`: the pipeline stops and
+`ctx.failed_step` / `ctx.error` say why.

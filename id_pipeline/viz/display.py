@@ -1,4 +1,5 @@
-"""Showing a result: readable field names, confidence, and the card with its fields labelled."""
+"""Showing a result: readable field names, confidence, and the document with its fields labelled.
+Both functions take the pipeline's Context (after ExtractFields)."""
 
 from pathlib import Path
 
@@ -63,18 +64,19 @@ def confidence_text(f: dict) -> str:
     return f"{100 * f['confidence']:.0f}%" if f.get("confidence") is not None else "rescued"
 
 
-def simple_fields(answer: dict) -> list[dict]:
-    """Only what is printed on the card: field, value, confidence."""
-    return [{"field": field_name(name, answer["country"]), "value": f["value"], "confidence": confidence_text(f)}
-            for name, f in answer.get("fields", {}).items()]
+def simple_fields(ctx) -> list[dict]:
+    """Only what is printed on the document: field, value, confidence."""
+    return [{"field": field_name(name, ctx.country), "value": f["value"], "confidence": confidence_text(f)}
+            for name, f in (ctx.fields or {}).items()]
 
 
-def draw_fields(image_path: Path, answer: dict) -> Image.Image:
-    """The card with each field boxed in its colour and named, and next to it the
-    list of fields with their values and confidence."""
-    img = Image.open(image_path).convert("RGB")
+def draw_fields(ctx) -> Image.Image:
+    """The document the text was read from, each field boxed in its colour and named, and
+    next to it the list of fields with their values and confidence."""
+    picture = next(p for p in (ctx.text_image, ctx.document, ctx.image) if p is not None)
+    img = Image.fromarray(picture[:, :, ::-1].copy() if picture.ndim == 3 else picture).convert("RGB")  # BGR -> RGB
     w, h = img.size
-    fields = answer.get("fields", {})
+    fields = ctx.fields or {}
     font = load_font(max(16, h // 30), " ".join(f["value"] for f in fields.values()))
     small = load_font(max(13, h // 42))
     panel_w = max(int(w * 0.6), 460)
@@ -83,11 +85,11 @@ def draw_fields(image_path: Path, answer: dict) -> Image.Image:
     d = ImageDraw.Draw(canvas)
     y = 24
     if not fields:
-        d.text((w + 20, y), answer.get("fields_note", "no fields"), fill=(150, 0, 0), font=small)
+        d.text((w + 20, y), ctx.fields_note or ctx.error or "no fields", fill=(150, 0, 0), font=small)
     for k, (name, f) in enumerate(fields.items()):
         colour = FIELD_COLOURS[k % len(FIELD_COLOURS)]
-        label = field_name(name, answer["country"])
-        box = answer["lines"][f["line"] - 1]["box"] if f.get("line") else None
+        label = field_name(name, ctx.country)
+        box = ctx.lines[f["line"] - 1]["box"] if f.get("line") and ctx.lines else None
         if box:
             pts = [tuple(p) for p in box]
             d.polygon(pts, outline=colour, width=max(3, w // 400))

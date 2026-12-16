@@ -10,11 +10,11 @@ from .normalize import DATE_FIELDS, parse_date
 
 
 # Turns the lines into named fields. IDNet cards use one fixed layout per country, so
-# each field is looked for where it sat on the learning cards (evaluate.py kie-learn
-# saves those positions in results/kie_templates.json). A line is a candidate for a
+# each field is looked for where it sat on the learning cards (kie-learn saves
+# those positions in model_params/kie_templates.json). A line is a candidate for a
 # field when it is near that position; a line whose format matches the field's learned
 # format (e.g. 99.99.9999) is preferred. Each line is used for at most one field.
-# Spanish issue date: hidden under the initials, so it comes from the rescue (step 6).
+# Spanish issue date: hidden under the initials, so it comes from the rescue (CorrectText).
 KIE_MAX_DISTANCE = 0.06      # fraction of the card size: further away = not this field
 KIE_FORMAT_PENALTY = 0.03    # added to the distance when the format does not match
 
@@ -41,12 +41,9 @@ def geometry(box, width: int, height: int) -> dict:
             "h": (max(ys) - min(ys)) / height}
 
 
-# The templates: idcard/kie_templates.json if it is there (copy it in once, so this folder
-# works on its own), else extract_txt/results/kie_templates.json (where kie-learn saves it).
-_HERE = Path(__file__).resolve().parent
-KIE_TEMPLATES_PATH = next((p for p in (_HERE / "kie_templates.json",
-                                       _HERE.parents[1] / "results" / "kie_templates.json") if p.exists()),
-                          _HERE / "kie_templates.json")
+# The templates: model_params/kie_templates.json, next to the other steps' model files.
+# They are made by the research tools' kie-learn (positions, formats, lengths per country).
+KIE_TEMPLATES_PATH = Path(__file__).resolve().parents[2] / "model_params" / "kie_templates.json"
 
 
 def load_templates(path) -> dict:
