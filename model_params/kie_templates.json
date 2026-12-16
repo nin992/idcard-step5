@@ -1,0 +1,1790 @@
+{
+ "engine": "paddleocr",
+ "learn": [
+  "ALB/generated.photos_v3_0027344.png",
+  "ALB/generated.photos_v3_0032587.png",
+  "ALB/generated.photos_v3_0084377.png",
+  "ALB/generated.photos_v3_0097387.png",
+  "ALB/generated.photos_v3_0204546.png",
+  "ALB/generated.photos_v3_0249677.png",
+  "ALB/generated.photos_v3_0545761.png",
+  "ALB/generated.photos_v3_0650535.png",
+  "ALB/generated.photos_v3_0753275_0712206_0295865.png",
+  "ALB/generated.photos_v3_0759817_0742496_0147785.png",
+  "ESP/generated.photos_v3_0084278.png",
+  "ESP/generated.photos_v3_0093977.png",
+  "ESP/generated.photos_v3_0143825_0270472_0023712.png",
+  "ESP/generated.photos_v3_0245061.png",
+  "ESP/generated.photos_v3_0318633.png",
+  "ESP/generated.photos_v3_0327236.png",
+  "ESP/generated.photos_v3_0367164.png",
+  "ESP/generated.photos_v3_0615917.png",
+  "ESP/generated.photos_v3_0782291.png",
+  "ESP/generated.photos_v3_0872323.png",
+  "EST/generated.photos_v3_0043601.png",
+  "EST/generated.photos_v3_0104084.png",
+  "EST/generated.photos_v3_0270287.png",
+  "EST/generated.photos_v3_0367164.png",
+  "EST/generated.photos_v3_0538539.png",
+  "EST/generated.photos_v3_0586610.png",
+  "EST/generated.photos_v3_0632130.png",
+  "EST/generated.photos_v3_0820108.png",
+  "EST/generated.photos_v3_0879347.png",
+  "EST/generated.photos_v3_0946782.png",
+  "FIN/generated.photos_v3_0044172.png",
+  "FIN/generated.photos_v3_0069564_0461624_0876017.png",
+  "FIN/generated.photos_v3_0141941.png",
+  "FIN/generated.photos_v3_0209900_0177583_0896038.png",
+  "FIN/generated.photos_v3_0257532.png",
+  "FIN/generated.photos_v3_0355854.png",
+  "FIN/generated.photos_v3_0435432.png",
+  "FIN/generated.photos_v3_0669365.png",
+  "FIN/generated.photos_v3_0794902_0122779_0561611.png",
+  "FIN/generated.photos_v3_0878232.png",
+  "GRC/generated.photos_v3_0066946.png",
+  "GRC/generated.photos_v3_0147629_0326230_0124259.png",
+  "GRC/generated.photos_v3_0218586.png",
+  "GRC/generated.photos_v3_0245701.png",
+  "GRC/generated.photos_v3_0359127.png",
+  "GRC/generated.photos_v3_0514285.png",
+  "GRC/generated.photos_v3_0624743.png",
+  "GRC/generated.photos_v3_0665588.png",
+  "GRC/generated.photos_v3_0705828.png",
+  "GRC/generated.photos_v3_0948617.png",
+  "LVA/generated.photos_v3_0031510.png",
+  "LVA/generated.photos_v3_0054479.png",
+  "LVA/generated.photos_v3_0187336.png",
+  "LVA/generated.photos_v3_0231441.png",
+  "LVA/generated.photos_v3_0291524.png",
+  "LVA/generated.photos_v3_0527975.png",
+  "LVA/generated.photos_v3_0671152.png",
+  "LVA/generated.photos_v3_0771349.png",
+  "LVA/generated.photos_v3_0808549.png",
+  "LVA/generated.photos_v3_0852094.png",
+  "RUS/generated.photos_v3_0122970.png",
+  "RUS/generated.photos_v3_0193517.png",
+  "RUS/generated.photos_v3_0241577_0982238_0903121.png",
+  "RUS/generated.photos_v3_0373384.png",
+  "RUS/generated.photos_v3_0487299.png",
+  "RUS/generated.photos_v3_0550971_0735117_0107617.png",
+  "RUS/generated.photos_v3_0646650.png",
+  "RUS/generated.photos_v3_0732863.png",
+  "RUS/generated.photos_v3_0901933_0742450_0639044.png",
+  "RUS/generated.photos_v3_0940917.png",
+  "SRB/generated.photos_v3_0058749_0041322_0638058.png",
+  "SRB/generated.photos_v3_0114180.png",
+  "SRB/generated.photos_v3_0147629_0326230_0212720.png",
+  "SRB/generated.photos_v3_0209780.png",
+  "SRB/generated.photos_v3_0348895.png",
+  "SRB/generated.photos_v3_0411204.png",
+  "SRB/generated.photos_v3_0491582.png",
+  "SRB/generated.photos_v3_0577474.png",
+  "SRB/generated.photos_v3_0766900.png",
+  "SRB/generated.photos_v3_0872466.png",
+  "SVK/generated.photos_v3_0012112.png",
+  "SVK/generated.photos_v3_0098757_0129901_0864288.png",
+  "SVK/generated.photos_v3_0355451.png",
+  "SVK/generated.photos_v3_0401120_0267995_0068932.png",
+  "SVK/generated.photos_v3_0503852.png",
+  "SVK/generated.photos_v3_0586952.png",
+  "SVK/generated.photos_v3_0668202.png",
+  "SVK/generated.photos_v3_0721219.png",
+  "SVK/generated.photos_v3_0874990.png",
+  "SVK/generated.photos_v3_0967031_0871737_0507995.png"
+ ],
+ "test": [
+  "ALB/generated.photos_v3_0031482_0683247_0593829.png",
+  "ALB/generated.photos_v3_0079468.png",
+  "ALB/generated.photos_v3_0091200.png",
+  "ALB/generated.photos_v3_0122863.png",
+  "ALB/generated.photos_v3_0221444.png",
+  "ALB/generated.photos_v3_0412314.png",
+  "ALB/generated.photos_v3_0597386_0055079_0961220.png",
+  "ALB/generated.photos_v3_0689549.png",
+  "ALB/generated.photos_v3_0758501.png",
+  "ALB/generated.photos_v3_0918064.png",
+  "ESP/generated.photos_v3_0088336_0553942_0901531.png",
+  "ESP/generated.photos_v3_0139029_0652990_0970987.png",
+  "ESP/generated.photos_v3_0201766.png",
+  "ESP/generated.photos_v3_0257264.png",
+  "ESP/generated.photos_v3_0323427.png",
+  "ESP/generated.photos_v3_0341292.png",
+  "ESP/generated.photos_v3_0412242.png",
+  "ESP/generated.photos_v3_0718125.png",
+  "ESP/generated.photos_v3_0824233_0968654_0497812.png",
+  "ESP/generated.photos_v3_0982004_0555149_0706541.png",
+  "EST/generated.photos_v3_0067478.png",
+  "EST/generated.photos_v3_0165010.png",
+  "EST/generated.photos_v3_0351298_0152979_0463857.png",
+  "EST/generated.photos_v3_0455731.png",
+  "EST/generated.photos_v3_0553646.png",
+  "EST/generated.photos_v3_0621018.png",
+  "EST/generated.photos_v3_0744446_0441797_0672384.png",
+  "EST/generated.photos_v3_0847605.png",
+  "EST/generated.photos_v3_0905876.png",
+  "EST/generated.photos_v3_0997149.png",
+  "FIN/generated.photos_v3_0061265.png",
+  "FIN/generated.photos_v3_0087233.png",
+  "FIN/generated.photos_v3_0207485.png",
+  "FIN/generated.photos_v3_0248051_0638494_0884593.png",
+  "FIN/generated.photos_v3_0350299.png",
+  "FIN/generated.photos_v3_0367164.png",
+  "FIN/generated.photos_v3_0644166.png",
+  "FIN/generated.photos_v3_0729187.png",
+  "FIN/generated.photos_v3_0858024.png",
+  "FIN/generated.photos_v3_0891818.png",
+  "GRC/generated.photos_v3_0142383.png",
+  "GRC/generated.photos_v3_0188488.png",
+  "GRC/generated.photos_v3_0242492.png",
+  "GRC/generated.photos_v3_0332109_0280827_0203248.png",
+  "GRC/generated.photos_v3_0446421.png",
+  "GRC/generated.photos_v3_0595054.png",
+  "GRC/generated.photos_v3_0642313.png",
+  "GRC/generated.photos_v3_0678639.png",
+  "GRC/generated.photos_v3_0738113.png",
+  "GRC/generated.photos_v3_0961042.png",
+  "LVA/generated.photos_v3_0048203.png",
+  "LVA/generated.photos_v3_0177113.png",
+  "LVA/generated.photos_v3_0198133.png",
+  "LVA/generated.photos_v3_0281823.png",
+  "LVA/generated.photos_v3_0365770.png",
+  "LVA/generated.photos_v3_0627728.png",
+  "LVA/generated.photos_v3_0676030.png",
+  "LVA/generated.photos_v3_0779838.png",
+  "LVA/generated.photos_v3_0826040.png",
+  "LVA/generated.photos_v3_0938168_0260366_0069057.png",
+  "RUS/generated.photos_v3_0125126.png",
+  "RUS/generated.photos_v3_0222984.png",
+  "RUS/generated.photos_v3_0296823.png",
+  "RUS/generated.photos_v3_0444393.png",
+  "RUS/generated.photos_v3_0530139.png",
+  "RUS/generated.photos_v3_0560240.png",
+  "RUS/generated.photos_v3_0659029.png",
+  "RUS/generated.photos_v3_0757219.png",
+  "RUS/generated.photos_v3_0911199.png",
+  "RUS/generated.photos_v3_0965157.png",
+  "SRB/generated.photos_v3_0098796.png",
+  "SRB/generated.photos_v3_0135754.png",
+  "SRB/generated.photos_v3_0156809.png",
+  "SRB/generated.photos_v3_0250430.png",
+  "SRB/generated.photos_v3_0385295_0694888_0232804.png",
+  "SRB/generated.photos_v3_0476734.png",
+  "SRB/generated.photos_v3_0575228_0634940_0821130.png",
+  "SRB/generated.photos_v3_0634034.png",
+  "SRB/generated.photos_v3_0776293_0798914_0350195.png",
+  "SRB/generated.photos_v3_0921579_0445679_0412038.png",
+  "SVK/generated.photos_v3_0061185.png",
+  "SVK/generated.photos_v3_0219622.png",
+  "SVK/generated.photos_v3_0359655.png",
+  "SVK/generated.photos_v3_0446421.png",
+  "SVK/generated.photos_v3_0531791.png",
+  "SVK/generated.photos_v3_0587163.png",
+  "SVK/generated.photos_v3_0668574.png",
+  "SVK/generated.photos_v3_0795718.png",
+  "SVK/generated.photos_v3_0902701.png",
+  "SVK/generated.photos_v3_0991992.png"
+ ],
+ "templates": {
+  "ALB": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99-99-9999": 10
+    },
+    "x": 0.4105,
+    "y": 0.5529,
+    "h": 0.0485,
+    "share": 1.0,
+    "spread": 0.0005,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "card_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "A9999999": 10
+    },
+    "x": 0.7533,
+    "y": 0.3783,
+    "h": 0.0441,
+    "share": 1.0,
+    "spread": 0.0014,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "country": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A/A": 10
+    },
+    "x": 0.4472,
+    "y": 0.3807,
+    "h": 0.057,
+    "share": 1.0,
+    "spread": 0.0004,
+    "length": [
+     18,
+     18
+    ]
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99-99-9999": 10
+    },
+    "x": 0.7629,
+    "y": 0.6357,
+    "h": 0.0515,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.6825,
+    "y": 0.5537,
+    "h": 0.0515,
+    "share": 1.0,
+    "spread": 0.0002,
+    "length": [
+     1,
+     1
+    ]
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 9,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3593,
+    "y": 0.2853,
+    "h": 0.0441,
+    "share": 1.0,
+    "spread": 0.0051,
+    "length": [
+     4,
+     8
+    ]
+   },
+   "issue_authority": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3449,
+    "y": 0.7309,
+    "h": 0.0471,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     2,
+     2
+    ]
+   },
+   "issue_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99-99-9999": 10
+    },
+    "x": 0.4079,
+    "y": 0.6445,
+    "h": 0.0493,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "personal_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "A99999999A": 10
+    },
+    "x": 0.7732,
+    "y": 0.7257,
+    "h": 0.0485,
+    "share": 1.0,
+    "spread": 0.0009,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "place_of_birth": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3883,
+    "y": 0.4643,
+    "h": 0.0434,
+    "share": 1.0,
+    "spread": 0.003,
+    "length": [
+     8,
+     10
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.374,
+    "y": 0.2007,
+    "h": 0.0522,
+    "share": 1.0,
+    "spread": 0.0088,
+    "length": [
+     4,
+     8
+    ]
+   }
+  },
+  "ESP": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99 99 9999": 10
+    },
+    "x": 0.3738,
+    "y": 0.5012,
+    "h": 0.0447,
+    "share": 1.0,
+    "spread": 0.0004,
+    "length": [
+     8,
+     8
+    ]
+   },
+   "card_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99999999A": 10
+    },
+    "x": 0.1436,
+    "y": 0.9395,
+    "h": 0.0629,
+    "share": 1.0,
+    "spread": 0.0006,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "country_code": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4111,
+    "y": 0.4178,
+    "h": 0.0447,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99 99 9999": 10
+    },
+    "x": 0.3762,
+    "y": 0.6614,
+    "h": 0.0508,
+    "share": 1.0,
+    "spread": 0.0004,
+    "length": [
+     8,
+     8
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3044,
+    "y": 0.4181,
+    "h": 0.0351,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     1,
+     1
+    ]
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 9,
+     "A A": 1
+    },
+    "x": 0.3427,
+    "y": 0.3398,
+    "h": 0.0447,
+    "share": 1.0,
+    "spread": 0.0073,
+    "length": [
+     4,
+     8
+    ]
+   },
+   "issue_date": {
+    "cards": 10,
+    "matched": 0,
+    "kind": "date",
+    "formats": {
+     "99 99 99": 10
+    }
+   },
+   "personal_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "A999999": 10
+    },
+    "x": 0.373,
+    "y": 0.5786,
+    "h": 0.0502,
+    "share": 1.0,
+    "spread": 0.0011,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "second_surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3498,
+    "y": 0.2509,
+    "h": 0.0411,
+    "share": 1.0,
+    "spread": 0.0192,
+    "length": [
+     3,
+     9
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3544,
+    "y": 0.1723,
+    "h": 0.0453,
+    "share": 1.0,
+    "spread": 0.009,
+    "length": [
+     4,
+     10
+    ]
+   }
+  },
+  "EST": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.6006,
+    "y": 0.6284,
+    "h": 0.05,
+    "share": 1.0,
+    "spread": 0.0005,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "card_num1": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "A9999999": 10
+    },
+    "x": 0.4524,
+    "y": 0.806,
+    "h": 0.0534,
+    "share": 1.0,
+    "spread": 0.0024,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "country": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.859,
+    "y": 0.4862,
+    "h": 0.0517,
+    "share": 1.0,
+    "spread": 0.0005,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.4373,
+    "y": 0.9164,
+    "h": 0.0466,
+    "share": 1.0,
+    "spread": 0.0008,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 0,
+    "kind": "text",
+    "formats": {
+     "A/A": 10
+    }
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3996,
+    "y": 0.3457,
+    "h": 0.0491,
+    "share": 1.0,
+    "spread": 0.007,
+    "length": [
+     3,
+     7
+    ]
+   },
+   "personal_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99999999999": 10
+    },
+    "x": 0.5996,
+    "y": 0.6776,
+    "h": 0.0414,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     11,
+     11
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4107,
+    "y": 0.2397,
+    "h": 0.0586,
+    "share": 1.0,
+    "spread": 0.0108,
+    "length": [
+     3,
+     7
+    ]
+   }
+  },
+  "FIN": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99.99.9999 -999A": 10
+    },
+    "x": 0.4162,
+    "y": 0.5197,
+    "h": 0.0462,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     15,
+     15
+    ]
+   },
+   "card_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "999999999": 10
+    },
+    "x": 0.6901,
+    "y": 0.351,
+    "h": 0.0479,
+    "share": 1.0,
+    "spread": 0.0005,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "country_code": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.9452,
+    "y": 0.3425,
+    "h": 0.0479,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.3714,
+    "y": 0.6901,
+    "h": 0.0479,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3502,
+    "y": 0.3553,
+    "h": 0.0531,
+    "share": 0.2,
+    "spread": 0.0043,
+    "length": [
+     1,
+     1
+    ],
+    "part": "end",
+    "words": 1
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3367,
+    "y": 0.2637,
+    "h": 0.0479,
+    "share": 1.0,
+    "spread": 0.0078,
+    "length": [
+     3,
+     7
+    ]
+   },
+   "issue_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.3706,
+    "y": 0.6139,
+    "h": 0.0479,
+    "share": 1.0,
+    "spread": 0.0009,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3596,
+    "y": 0.2072,
+    "h": 0.0479,
+    "share": 1.0,
+    "spread": 0.0046,
+    "length": [
+     5,
+     9
+    ]
+   }
+  },
+  "GRC": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99 A 99": 10
+    },
+    "x": 0.6809,
+    "y": 0.4956,
+    "h": 0.0324,
+    "share": 1.0,
+    "spread": 0.0007,
+    "length": [
+     7,
+     7
+    ]
+   },
+   "card_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "A9999999": 10
+    },
+    "x": 0.8191,
+    "y": 0.1631,
+    "h": 0.0349,
+    "share": 1.0,
+    "spread": 0.0004,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "country": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A/A": 10
+    },
+    "x": 0.5326,
+    "y": 0.4209,
+    "h": 0.0374,
+    "share": 0.4444,
+    "spread": 0.0,
+    "length": [
+     17,
+     17
+    ]
+   },
+   "country_code": {
+    "cards": 10,
+    "matched": 0,
+    "kind": "text",
+    "formats": {
+     "A/A": 10
+    }
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99 A 99": 10
+    },
+    "x": 0.6838,
+    "y": 0.6519,
+    "h": 0.0311,
+    "share": 1.0,
+    "spread": 0.0009,
+    "length": [
+     7,
+     7
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3816,
+    "y": 0.4589,
+    "h": 0.0299,
+    "share": 0.1111,
+    "spread": 0.0018,
+    "length": [
+     1,
+     1
+    ],
+    "part": "end",
+    "words": 1
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3847,
+    "y": 0.3773,
+    "h": 0.0299,
+    "share": 1.0,
+    "spread": 0.0084,
+    "length": [
+     4,
+     10
+    ]
+   },
+   "given_name_greek": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.384,
+    "y": 0.34,
+    "h": 0.0299,
+    "share": 1.0,
+    "spread": 0.0038,
+    "length": [
+     4,
+     10
+    ]
+   },
+   "height": {
+    "cards": 10,
+    "matched": 0,
+    "kind": "number",
+    "formats": {
+     "9,99": 10
+    }
+   },
+   "issue_authority": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A.A.A./A.A.- A.A.A.": 10
+    },
+    "x": 0.6305,
+    "y": 0.6912,
+    "h": 0.0399,
+    "share": 0.2,
+    "spread": 0.0002,
+    "length": [
+     18,
+     18
+    ]
+   },
+   "issue_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99 A 99": 10
+    },
+    "x": 0.6835,
+    "y": 0.6133,
+    "h": 0.0311,
+    "share": 1.0,
+    "spread": 0.0007,
+    "length": [
+     7,
+     7
+    ]
+   },
+   "place_of_birth_english": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.6626,
+    "y": 0.5741,
+    "h": 0.0311,
+    "share": 1.0,
+    "spread": 0.0075,
+    "length": [
+     5,
+     10
+    ]
+   },
+   "place_of_birth_greek": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.6695,
+    "y": 0.5349,
+    "h": 0.0311,
+    "share": 1.0,
+    "spread": 0.0047,
+    "length": [
+     4,
+     10
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4212,
+    "y": 0.2649,
+    "h": 0.0299,
+    "share": 1.0,
+    "spread": 0.0128,
+    "length": [
+     7,
+     15
+    ]
+   },
+   "surname_greek": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4186,
+    "y": 0.2267,
+    "h": 0.0299,
+    "share": 1.0,
+    "spread": 0.0117,
+    "length": [
+     7,
+     14
+    ]
+   }
+  },
+  "LVA": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99.99.9999.": 10
+    },
+    "x": 0.35,
+    "y": 0.4629,
+    "h": 0.0289,
+    "share": 1.0,
+    "spread": 0.0004,
+    "length": [
+     11,
+     11
+    ]
+   },
+   "card_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "A9999999": 10
+    },
+    "x": 0.741,
+    "y": 0.1959,
+    "h": 0.0289,
+    "share": 1.0,
+    "spread": 0.0008,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "country": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3419,
+    "y": 0.3863,
+    "h": 0.0296,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     8,
+     8
+    ]
+   },
+   "country_code": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4241,
+    "y": 0.193,
+    "h": 0.0322,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99.99.9999.": 10
+    },
+    "x": 0.3475,
+    "y": 0.6976,
+    "h": 0.0263,
+    "share": 1.0,
+    "spread": 0.0002,
+    "length": [
+     11,
+     11
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 0,
+    "kind": "text",
+    "formats": {
+     "A/A": 10
+    }
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3378,
+    "y": 0.3171,
+    "h": 0.0286,
+    "share": 1.0,
+    "spread": 0.0033,
+    "length": [
+     4,
+     9
+    ]
+   },
+   "height": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "999": 10
+    },
+    "x": 0.5427,
+    "y": 0.382,
+    "h": 0.0302,
+    "share": 1.0,
+    "spread": 0.0002,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "issue_authority_line1": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A A": 10
+    },
+    "x": 0.3567,
+    "y": 0.5224,
+    "h": 0.027,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "issue_authority_line2": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3346,
+    "y": 0.5529,
+    "h": 0.0276,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     6,
+     6
+    ]
+   },
+   "issue_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "99.99.9999.": 10
+    },
+    "x": 0.3491,
+    "y": 0.62,
+    "h": 0.025,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     11,
+     11
+    ]
+   },
+   "personal_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "999999-99999": 10
+    },
+    "x": 0.5944,
+    "y": 0.4625,
+    "h": 0.027,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     12,
+     12
+    ]
+   },
+   "place_of_birth": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.5735,
+    "y": 0.5436,
+    "h": 0.0276,
+    "share": 1.0,
+    "spread": 0.0054,
+    "length": [
+     5,
+     10
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3361,
+    "y": 0.2551,
+    "h": 0.0299,
+    "share": 1.0,
+    "spread": 0.0087,
+    "length": [
+     5,
+     9
+    ]
+   }
+  },
+  "RUS": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.6998,
+    "y": 0.4392,
+    "h": 0.0365,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4164,
+    "y": 0.4406,
+    "h": 0.0449,
+    "share": 1.0,
+    "spread": 0.0002,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.6045,
+    "y": 0.2862,
+    "h": 0.0393,
+    "share": 1.0,
+    "spread": 0.0079,
+    "length": [
+     5,
+     10
+    ]
+   },
+   "patronymic_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.6254,
+    "y": 0.1352,
+    "h": 0.036,
+    "share": 1.0,
+    "spread": 0.0095,
+    "length": [
+     7,
+     14
+    ]
+   },
+   "place_of_birth": {
+    "cards": 10,
+    "matched": 9,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.6024,
+    "y": 0.5145,
+    "h": 0.0393,
+    "share": 1.0,
+    "spread": 0.0181,
+    "length": [
+     4,
+     11
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.565,
+    "y": 0.3611,
+    "h": 0.0402,
+    "share": 1.0,
+    "spread": 0.0171,
+    "length": [
+     4,
+     9
+    ]
+   }
+  },
+  "SRB": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.3581,
+    "y": 0.3827,
+    "h": 0.0276,
+    "share": 1.0,
+    "spread": 0.0002,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "card_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "999999999": 10
+    },
+    "x": 0.6959,
+    "y": 0.1519,
+    "h": 0.0286,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "country": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3488,
+    "y": 0.3229,
+    "h": 0.0302,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     6,
+     6
+    ]
+   },
+   "country_code": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4568,
+    "y": 0.1519,
+    "h": 0.0336,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.9096,
+    "y": 0.6647,
+    "h": 0.0282,
+    "share": 1.0,
+    "spread": 0.0002,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 0,
+    "kind": "text",
+    "formats": {
+     "A / A": 10
+    }
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3496,
+    "y": 0.2688,
+    "h": 0.0289,
+    "share": 1.0,
+    "spread": 0.0076,
+    "length": [
+     5,
+     8
+    ]
+   },
+   "issue_authority": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A A A, A A A A": 10
+    },
+    "x": 0.5608,
+    "y": 0.5904,
+    "h": 0.0276,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     34,
+     34
+    ]
+   },
+   "issue_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.3589,
+    "y": 0.6524,
+    "h": 0.0309,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "personal_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "9999999999999": 10
+    },
+    "x": 0.7205,
+    "y": 0.3821,
+    "h": 0.0276,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     13,
+     13
+    ]
+   },
+   "place_of_birth": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A, A A": 10
+    },
+    "x": 0.6012,
+    "y": 0.4412,
+    "h": 0.0276,
+    "share": 1.0,
+    "spread": 0.0091,
+    "length": [
+     20,
+     27
+    ]
+   },
+   "place_of_residence_line1": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A A, A": 10
+    },
+    "x": 0.4471,
+    "y": 0.5017,
+    "h": 0.0276,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     19,
+     19
+    ]
+   },
+   "place_of_residence_line2": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A A": 10
+    },
+    "x": 0.3675,
+    "y": 0.5306,
+    "h": 0.0302,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     9,
+     9
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3528,
+    "y": 0.2056,
+    "h": 0.0323,
+    "share": 1.0,
+    "spread": 0.0172,
+    "length": [
+     5,
+     11
+    ]
+   }
+  },
+  "SVK": {
+   "birthday": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.7934,
+    "y": 0.4033,
+    "h": 0.051,
+    "share": 1.0,
+    "spread": 0.0003,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "card_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "A999999": 10
+    },
+    "x": 0.4544,
+    "y": 0.632,
+    "h": 0.0684,
+    "share": 1.0,
+    "spread": 0.0011,
+    "length": [
+     8,
+     8
+    ]
+   },
+   "country_code": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3796,
+    "y": 0.4008,
+    "h": 0.0531,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     3,
+     3
+    ]
+   },
+   "expire_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.7941,
+    "y": 0.6795,
+    "h": 0.0489,
+    "share": 1.0,
+    "spread": 0.0007,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "gender": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3633,
+    "y": 0.4979,
+    "h": 0.0628,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     1,
+     1
+    ]
+   },
+   "given_name": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4019,
+    "y": 0.3128,
+    "h": 0.0531,
+    "share": 1.0,
+    "spread": 0.0082,
+    "length": [
+     4,
+     8
+    ]
+   },
+   "issue_authority": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.4295,
+    "y": 0.7723,
+    "h": 0.0587,
+    "share": 1.0,
+    "spread": 0.0,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "issue_date": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "date",
+    "formats": {
+     "99.99.9999": 10
+    },
+    "x": 0.7937,
+    "y": 0.773,
+    "h": 0.0545,
+    "share": 1.0,
+    "spread": 0.0009,
+    "length": [
+     10,
+     10
+    ]
+   },
+   "personal_num": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "number",
+    "formats": {
+     "999999/9999": 10
+    },
+    "x": 0.8095,
+    "y": 0.4937,
+    "h": 0.0517,
+    "share": 1.0,
+    "spread": 0.0004,
+    "length": [
+     11,
+     11
+    ]
+   },
+   "surname": {
+    "cards": 10,
+    "matched": 10,
+    "kind": "text",
+    "formats": {
+     "A": 10
+    },
+    "x": 0.3988,
+    "y": 0.2196,
+    "h": 0.0573,
+    "share": 1.0,
+    "spread": 0.0066,
+    "length": [
+     4,
+     7
+    ]
+   }
+  }
+ }
+}
