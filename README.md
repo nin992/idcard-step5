@@ -29,7 +29,7 @@ Images are read in memory and never saved.
 
 ```
 app.py                     command line; make_pipeline() builds the steps in order
-api.py                     HTTP API (FastAPI): POST /read, POST /read/image, GET /health
+api.py                     HTTP API (FastAPI): POST /read, GET /health
 model_params/              kie_templates.json (copy it in; not on GitHub)
 id_pipeline/
     pipeline.py            Pipeline, Step, StepError

@@ -46,20 +46,14 @@ def test_bad_requests(client, monkeypatch):
     assert client.post("/read", files=png).status_code == 413
 
 
+def test_only_json_no_picture(client):
+    r = client.post("/read", files={"image": ("card.png", PNG, "image/png")}, data={"draw": "true"})
+    assert r.headers["content-type"] == "application/json" and "image_png_base64" not in r.json()
+    assert client.post("/read/image", files={"image": ("card.png", PNG, "image/png")}).status_code == 404
+
+
 def test_no_text_is_an_answer_not_an_error(client, monkeypatch):
     monkeypatch.setattr(api.engine, "ocr", lambda image, lang: [])
     body = client.post("/read", files={"image": ("card.png", PNG, "image/png")}).json()
     assert body["ok"] is False and body["error"] == "no text found on the document"
 
-
-def test_boxed_picture_as_png_and_inside_the_json(client):
-    png = {"image": ("card.png", PNG, "image/png")}
-    r = client.post("/read/image", files=png)
-    assert r.status_code == 200 and r.headers["content-type"] == "image/png"
-    picture = cv2.imdecode(np.frombuffer(r.content, np.uint8), cv2.IMREAD_COLOR)
-    assert picture.shape[0] == 80 and picture.shape[1] > 120               # the card, with the field list beside it
-    body = client.post("/read", files=png, data={"draw": "true"}).json()
-    import base64
-    assert base64.b64decode(body["image_png_base64"]) == r.content
-    assert "image_png_base64" not in client.post("/read", files=png).json()     # only when asked
-    assert client.post("/read/image", files=png, data={"country": "XYZ"}).status_code == 400
