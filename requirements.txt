@@ -5,3 +5,7 @@ numpy==2.3.5
 pillow==13.0.0
 pytesseract==0.3.13
 pytest==9.2.0
+fastapi
+uvicorn
+python-multipart
+httpx

@@ -17,10 +17,19 @@ print(ctx.summary())
 
 Command line: `python app.py card.png` (`--country SRB`, `--latin`, `--json`, `--draw out.png`).
 
+HTTP API (local only): `uvicorn api:app --host 127.0.0.1 --port 8000`, then open
+http://127.0.0.1:8000/docs. `POST /read` takes the form fields `image` (file), `country`
+(AUTO or a code), `latin` (true/false) and `draw` (true/false) and returns the same JSON as
+`--json`, plus the boxed card as base64 PNG when `draw` is true; `POST /read/image` takes the
+same fields and answers with the boxed card itself (PNG);
+`GET /health` says whether it runs and whether the KIE templates were found.
+Images are read in memory and never saved.
+
 ## Layout
 
 ```
 app.py                     command line; make_pipeline() builds the steps in order
+api.py                     HTTP API (FastAPI): POST /read, POST /read/image, GET /health
 model_params/              kie_templates.json (copy it in; not on GitHub)
 id_pipeline/
     pipeline.py            Pipeline, Step, StepError
