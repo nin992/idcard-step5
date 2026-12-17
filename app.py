@@ -25,6 +25,12 @@ def result(ctx) -> dict:
             "timings_ms": {k: round(v, 1) for k, v in ctx.timings_ms.items()}}
 
 
+def kie_result(ctx) -> dict:
+    """Only the extracted fields (KIE), without the OCR lines."""
+    return {"ok": ctx.ok, "error": ctx.error, "country": ctx.country,
+            "fields": ctx.fields, "fields_note": ctx.fields_note}
+
+
 def main():
     ap = argparse.ArgumentParser(description="Read an ID card's printed text and fields.")
     ap.add_argument("image")

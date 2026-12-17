@@ -28,12 +28,12 @@ def test_health(client):
 
 
 def test_read_an_image(client):
-    r = client.post("/read", files={"image": ("card.png", PNG, "image/png")}, data={"latin": "true"})
+    r = client.post("/read", files={"image": ("card.png", PNG, "image/png")}, data={"latin": "true", "full": "true"})
     body = r.json()
     assert r.status_code == 200 and body["ok"] and body["country"] == "ESP"
     assert [l["text"] for l in body["lines"]] == ["ESPANA", "GARCIA", "17 08 24"]
     assert body["lines"][1]["text_latin"] == "GARCIA"
-    r = client.post("/read", files={"image": ("card.png", PNG, "image/png")}, data={"country": "esp"})
+    r = client.post("/read", files={"image": ("card.png", PNG, "image/png")}, data={"country": "esp", "full": "true"})
     assert r.status_code == 200 and r.json()["country_detection"] == {"mode": "chosen by user"}
 
 
@@ -44,6 +44,11 @@ def test_bad_requests(client, monkeypatch):
     assert client.post("/read").status_code == 422                                  # no image at all
     monkeypatch.setattr(api, "MAX_UPLOAD_BYTES", 10)
     assert client.post("/read", files=png).status_code == 413
+
+
+def test_fields_only_by_default(client):
+    body = client.post("/read", files={"image": ("card.png", PNG, "image/png")}).json()
+    assert set(body) == {"ok", "error", "country", "fields", "fields_note"}
 
 
 def test_only_json_no_picture(client):

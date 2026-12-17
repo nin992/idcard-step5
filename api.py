@@ -3,7 +3,8 @@
     uvicorn api:app --host 127.0.0.1 --port 8000
 
     GET  /health                 is it running, which countries, are the KIE templates there
-    POST /read                   form fields: image (file), country (AUTO or a code), latin (true/false)
+    POST /read                   form fields: image (file), country (AUTO or a code), latin (true/false),
+                                 full (false: only the fields; true: also the OCR lines and text)
     http://127.0.0.1:8000/docs   try it in the browser
 
 Images are read in memory and never saved; nothing about them is logged.
@@ -14,7 +15,7 @@ import threading
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 
-from app import make_pipeline, result
+from app import kie_result, make_pipeline, result
 from id_pipeline import decode_image
 from id_pipeline.viz import KIE_TEMPLATES_PATH, SCOPE, BadInput, OcrEngine, check_country
 from id_pipeline.viz.ocr import is_auto
@@ -46,8 +47,9 @@ def health():
 @app.post("/read")
 def read(image: UploadFile = File(..., description="the card picture (PNG, JPEG, WebP, BMP or TIFF)"),
          country: str = Form("AUTO", description="AUTO or ALB, ESP, EST, FIN, GRC, LVA, RUS, SRB, SVK"),
-         latin: bool = Form(False, description="also give each line in plain Latin (ICAO)")):
-    """The text and fields as JSON. 400: wrong country or not an image. 413: file too big.
+         latin: bool = Form(False, description="also give each line in plain Latin (ICAO)"),
+         full: bool = Form(False, description="false: only the fields (KIE); true: also every OCR line, the text and timings")):
+    """The fields (KIE) as JSON; with full=true also the OCR lines and text. 400: wrong country or not an image. 413: file too big.
     500: a bug inside a step. 200 with "ok": false: the card could not be read (e.g. no text
     found), with the reason in "error"."""
     try:
@@ -64,4 +66,4 @@ def read(image: UploadFile = File(..., description="the card picture (PNG, JPEG,
     ctx = pipeline.run(picture, image.filename)
     if ctx.error_kind == "internal":
         raise HTTPException(status_code=500, detail=f"internal error in step {ctx.failed_step}: {ctx.error}")
-    return result(ctx)
+    return result(ctx) if full else kie_result(ctx)
